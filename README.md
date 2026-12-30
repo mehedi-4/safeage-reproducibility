@@ -28,7 +28,7 @@ The original two authors labeled disjoint subsets. In the follow-up, two auditor
 
 ## Dataset and seed-42 checkpoints
 
-- [SafeAge dataset on Zenodo](https://doi.org/10.5281/zenodo.23622437). The experiment inputs are called SafeAge v3. The Zenodo version DOI identifies deposit version v1. The record lists CC BY 4.0. The licenses of the legacy source examples are undocumented.
+- [SafeAge dataset on Zenodo](https://doi.org/10.5281/zenodo.23622437). The experiment inputs are called SafeAge v3. The Zenodo version DOI identifies deposit version v1. The record lists CC BY 4.0.
 - [SafeAge Guard, pinned release](https://huggingface.co/mehedi4/SafeAge-Guard/tree/d2925887c9276c9e64af4f2b2e55aadf9a0c7526)
 - [SafeAge-adapted TigerLLM, pinned release](https://huggingface.co/mehedi4/SafeAge-TigerLLM-1B/tree/aa05a324800a3d2d6ba680f8f719986f04c782b7)
 - [SafeAge XLM-R, pinned release](https://huggingface.co/mehedi4/SafeAge-XLM-R-Base/tree/3fb84d78a184caeb224072dcefed3b8c3c5fab9d)
