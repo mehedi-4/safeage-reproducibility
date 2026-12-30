@@ -1,0 +1,7 @@
+model,scope,rows,baseline_vs_archived_changed,baseline_vs_archived_max_probability_delta,alternative_changed,baseline_wrong_alternative_correct,baseline_correct_alternative_wrong
+qwen,full_test,1204,0,1.1102230246251565e-16,21,15,6
+qwen,originally_truncated,57,0,1.1102230246251565e-16,21,15,6
+tiger,full_test,1204,0,2.220446049250313e-16,7,7,0
+tiger,originally_truncated,19,0,1.1102230246251565e-16,7,7,0
+xlmr,full_test,1204,0,3.2292026752589464e-07,8,8,0
+xlmr,originally_truncated,32,0,1.1102230246251565e-16,8,8,0

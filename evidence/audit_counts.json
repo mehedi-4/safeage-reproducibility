@@ -1,0 +1,9 @@
+{
+  "cases": 301,
+  "both_allow": 189,
+  "both_block": 112,
+  "first_allow_second_block": 0,
+  "first_block_second_allow": 0,
+  "matching_released_labels": 301,
+  "reason_code_differences": 21
+}

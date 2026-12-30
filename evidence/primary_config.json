@@ -1,0 +1,19 @@
+{
+  "bootstrap_replicates": 10000,
+  "seed": 20261024,
+  "resampling": "paired connected-group bootstrap",
+  "models": [
+    "tfidf",
+    "xlmr",
+    "tiger",
+    "qwen"
+  ],
+  "thresholds": {
+    "tfidf": 0.48,
+    "xlmr": 0.99,
+    "tiger": 0.08,
+    "qwen": 0.24
+  },
+  "interval": "percentile 95%",
+  "note": "conditional on saved models, frozen operating points, and supplied annotations; no training-seed variance"
+}
